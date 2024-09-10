@@ -1,6 +1,6 @@
 # AntCraft: Build a home your ants will love!
 
-![AntCraft](https://github.com/user-attachments/assets/6aed7003-464b-48a1-ab0a-5ac31fafcc06)
+![pixil-frame-0](https://github.com/user-attachments/assets/8bf556c8-1c99-4c06-91dd-89c266a90e3f)
 
 **AntCraft** is a **parametric, 3D printable, modular, and open-source formicarium** that you can easily create and customize. It’s designed with simplicity, durability, and expandability in mind, making it the perfect environment for your growing ant colony.
 
