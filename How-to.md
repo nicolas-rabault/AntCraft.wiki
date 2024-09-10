@@ -5,7 +5,7 @@ There are two ways to create your custom AntCraft formicarium STL files:
 ### 1. **Download Pre-Made Models (Easiest Option)**
 If you're looking for a quick and simple way to start, you can download **ready-made STL files** from our community existing model library. These models are optimized for easy printing and assembly and are all compatible together.
 
-[Download STL Files](#link-to-stl-files)
+[Download STL Files](https://github.com/nicolas-rabault/AntCraft/wiki/Model-library)
 
 ### 2. **Create a Custom Nest (Advanced Option)**
 For those who want a more personalized touch or want to create and share their own design, you can generate a **custom nest frame** and design your own galleries and parts by yourself. This method gives you full creative control over your formicarium's layout.
