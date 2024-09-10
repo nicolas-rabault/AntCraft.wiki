@@ -16,4 +16,4 @@
 
 ## Ready to Get Started?
 
-Want to build the perfect home for your ants with AntCraft? Head over to the [How To](#link-to-how-to-page) page and get started today!
+Want to build the perfect home for your ants with AntCraft? Head over to the [How To](https://github.com/nicolas-rabault/AntCraft/wiki/How-to) page and get started today!
