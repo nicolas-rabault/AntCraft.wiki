@@ -1,22 +1,49 @@
-![pixil-frame-0](https://github.com/user-attachments/assets/8bf556c8-1c99-4c06-91dd-89c266a90e3f)
+## Get your STL files
 
-This project is an open-source parametric modular 3D printable ant farm.
-It is designed to be easily customizable, easy to print and assemble, and to be a good environment for your ants.
+There are two ways to create your custom AntCraft formicarium STL files:
 
-Because of it's modularity it can be easily expanded in size to fit your ants colony growth.
+### 1. **Download Pre-Made Models (Easiest Option)**
+If you're looking for a quick and simple way to start, you can download **ready-made STL files** from our community existing model library. These models are optimized for easy printing and assembly and are all compatible together.
 
-![AntCraft](https://github.com/user-attachments/assets/6aed7003-464b-48a1-ab0a-5ac31fafcc06)
+[Download STL Files](#link-to-stl-files)
 
-## Features
+### 2. **Create a Custom Nest (Advanced Option)**
+For those who want a more personalized touch or want to create and share their own design, you can generate a **custom nest frame** and design your own galleries and parts by yourself. This method gives you full creative control over your formicarium's layout.
 
-- **Parametric** : You can change the size and all options of the formicarium. Then you can customize the galeries and the hunting area to fit your ants colony.
-- **Community** : The AntCraft formicarium is an open-source project. You can share your creation use creations of others and help the community to improve the formicarium.
-- **Modular** : Parts are compatible with each other and can be easily assembled and disassembled. This allow you to create the perfect set for your ants colony.
-- **Durable** : Designed to be durable and to survive to your ants mandibles.
-- **Beautiful** : The AntCraft formicarium is designed to be beautiful and to be a good piece of furniture for your home. You can choose the outside color to be nice and the inside to simplify the observation of your ants.
-- **Easy to maintain** : The formicarium is designed to be easily cleaned and maintained. You can see the water level and easily refill it. Some feader and waterer can be added to the formicarium hunting area to feed your ants.
-- **Easy to build** : The formicarium is designed to be easily printed and assembled. You can print the parts with a standard 3D printer unsing only PLA and assemble them easy to find parts.
-- **Safe** : The formicarium is designed to be safe for your ants. The walls are easily climbable and escape proof.
-- **Complete** : Feaders, waterers, pliers, test tubes link, pipes link, and other accessories are available to complete your kit.
+[Generate a Custom Nest](#link-to-custom-nest-guide)
 
-You can choose to easily make your own custom formicarium by changing the parameters in <a href="https://cad.onshape.com/documents/d7ddd3ac884f473f8009b440/w/5948ea134c8dfe00e7d1d0a3/e/03ab3f3200ff395ac19bfa24?renderMode=0&uiState=66e00d7f8beaf323cb183237">the Onshape document</a> or to directly download the stl files from the THINGIVERSE page or directly from an example project on <a href="https://cad.onshape.com/documents/d7ddd3ac884f473f8009b440/w/5948ea134c8dfe00e7d1d0a3/e/03ab3f3200ff395ac19bfa24?renderMode=0&uiState=66e00d7f8beaf323cb183237">Onshape</a>.
+---
+
+## Learn About Options and Parts
+
+AntCraft offers a variety of **options and parts** to make your formicarium unique. Whether you want different chamber sizes, ventilation options, integrated thermometers, or extra accessories, you can explore all the possibilities on the **Options and Parts** page.
+
+[Explore Options and Parts](#link-to-options-and-parts)
+
+---
+
+## Additional Parts You’ll Need
+
+Besides the 3D printed components, you'll need some extra materials to complete your formicarium, such as tubing, water containers, and ventilation mesh. Be sure to visit the **Additional Parts** page to get everything you need.
+
+[See Additional Parts](#link-to-additional-parts)
+
+---
+
+## Assembly Instructions
+
+Once you've gathered all your parts, it's time to assemble your formicarium. Follow the step-by-step guide on the **How to Assemble** page to ensure everything fits together perfectly.
+
+[How to Assemble Your Formicarium](#link-to-assembly-guide)
+
+---
+
+## Maintaining Your Formicarium
+
+To keep your ants healthy and your formicarium functioning properly, regular maintenance is key. Learn how to care for your formicarium on the **How to Maintain** page.
+
+[How to Maintain Your Formicarium](#link-to-maintenance-guide)
+
+---
+
+You're now ready to start building your AntCraft formicarium! Whether you're using our pre-made models or designing your own, this project is designed to be accessible and fun. Happy crafting!
