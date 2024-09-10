@@ -2,7 +2,7 @@ Here, you'll find a collection of ready-to-print STL files for various AntCraft 
 
 | Name               | Link                                               | Description                                                                  | Image                                                    |
 |--------------------|----------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------|
-| Classic Nest        | [Download STL](#link-to-classic-nest)              | A standard, all-purpose formicarium perfect for beginner ant-keepers.         | ![Classic Nest](#link-to-image)                          |
+| Classic Nest        | [Download STL](#link-to-classic-nest)              | A standard, all-purpose formicarium perfect for beginner ant-keepers.         | ![AntCraft](https://github.com/user-attachments/assets/6aed7003-464b-48a1-ab0a-5ac31fafcc06)                          |
 | Large Colony Kit    | [Download STL](#link-to-large-colony-kit)          | Designed for large colonies, with extra chambers and larger hunting areas.    | ![Large Colony Kit](#link-to-image)                      |
 | Compact Vertical Nest| [Download STL](#link-to-compact-vertical-nest)    | A space-saving vertical design ideal for small spaces.                       | ![Compact Vertical Nest](#link-to-image)                 |
 | Modular Starter Set | [Download STL](#link-to-modular-starter-set)       | A basic modular kit that allows for easy expansion as your colony grows.      | ![Modular Starter Set](#link-to-image)                   |
