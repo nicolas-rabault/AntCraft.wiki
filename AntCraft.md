@@ -1,26 +1,19 @@
-![pixil-frame-0](https://github.com/user-attachments/assets/8bf556c8-1c99-4c06-91dd-89c266a90e3f)
-
-A parametric, 3D printable, modular, and open-source formicarium you can easily create and customize!
-
----
-
-This project is an open-source parametric modular 3D printable ant farm.
-It is designed to be easily customizable, easy to print and assemble, and to be a good environment for your ants.
-
-Because of it's modularity it can be easily expanded in size to fit your ants colony growth.
+# AntCraft: Build a home your ants will love!
 
 ![AntCraft](https://github.com/user-attachments/assets/6aed7003-464b-48a1-ab0a-5ac31fafcc06)
 
-## Features
+**AntCraft** is a **parametric, 3D printable, modular, and open-source formicarium** that you can easily create and customize. It’s designed with simplicity, durability, and expandability in mind, making it the perfect environment for your growing ant colony.
 
-- **Parametric** : You can change the size and all options of the formicarium. Then you can customize the galeries and the hunting area to fit your ants colony.
-- **Community** : The AntCraft formicarium is an open-source project. You can share your creation use creations of others and help the community to improve the formicarium.
-- **Modular** : Parts are compatible with each other and can be easily assembled and disassembled. This allow you to create the perfect set for your ants colony.
-- **Durable** : Designed to be durable and to survive to your ants mandibles.
-- **Beautiful** : The AntCraft formicarium is designed to be beautiful and to be a good piece of furniture for your home. You can choose the outside color to be nice and the inside to simplify the observation of your ants.
-- **Easy to maintain** : The formicarium is designed to be easily cleaned and maintained. You can see the water level and easily refill it. Some feader and waterer can be added to the formicarium hunting area to feed your ants.
-- **Easy to build** : The formicarium is designed to be easily printed and assembled. You can print the parts with a standard 3D printer unsing only PLA and assemble them easy to find parts.
-- **Safe** : The formicarium is designed to be safe for your ants. The walls are easily climbable and escape proof.
-- **Complete** : Feaders, waterers, pliers, test tubes link, pipes link, and other accessories are available to complete your kit.
+![AntCraft](https://github.com/user-attachments/assets/6aed7003-464b-48a1-ab0a-5ac31fafcc06)
 
-You can choose to easily make your own custom formicarium by changing the parameters in <a href="https://cad.onshape.com/documents/d7ddd3ac884f473f8009b440/w/5948ea134c8dfe00e7d1d0a3/e/03ab3f3200ff395ac19bfa24?renderMode=0&uiState=66e00d7f8beaf323cb183237">the Onshape document</a> or to directly download the stl files from the THINGIVERSE page or directly from an example project on <a href="https://cad.onshape.com/documents/d7ddd3ac884f473f8009b440/w/5948ea134c8dfe00e7d1d0a3/e/03ab3f3200ff395ac19bfa24?renderMode=0&uiState=66e00d7f8beaf323cb183237">Onshape</a>.
+## Why Choose AntCraft?
+
+- **Parametric**: Customize every detail—from the size to the gallery design—to suit your colony's needs.
+- **Modular**: Expand and modify your setup as your ant colony grows. Parts can be easily rearranged or swapped.
+- **Community-Driven**: Being open-source, you can contribute your designs, use others' ideas, and help enhance the AntCraft formicarium.
+- **Durable & Stylish**: Strong enough to withstand ant activity, with a beautiful design that complements your home decor. Customize exterior colors and design interiors for easy ant observation.
+- **Low Maintenance**: Easy to clean, refill, and maintain with built-in water indicators and optional feeding accessories.
+
+## Ready to Get Started?
+
+Want to build the perfect home for your ants with AntCraft? Head over to the [How To](#link-to-how-to-page) page and get started today!
