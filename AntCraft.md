@@ -1,4 +1,4 @@
-# AntCraft: Build a home your ants will love!
+# Build a home your ants will love!
 
 ![pixil-frame-0](https://github.com/user-attachments/assets/8bf556c8-1c99-4c06-91dd-89c266a90e3f)
 
