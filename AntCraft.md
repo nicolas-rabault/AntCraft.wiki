@@ -1,11 +1,11 @@
-![](img/logo.png)
+![pixil-frame-0](https://github.com/user-attachments/assets/8bf556c8-1c99-4c06-91dd-89c266a90e3f)
 
 This project is an open-source parametric modular 3D printable ant farm.
 It is designed to be easily customizable, easy to print and assemble, and to be a good environment for your ants.
 
 Because of it's modularity it can be easily expanded in size to fit your ants colony growth.
 
-![](img/starter_kit.png)
+![AntCraft](https://github.com/user-attachments/assets/6aed7003-464b-48a1-ab0a-5ac31fafcc06)
 
 ## Features
 
