@@ -34,7 +34,7 @@ Besides the 3D printed components, you'll need some extra materials to complete 
 
 Once you've gathered all your parts, it's time to assemble your formicarium. Follow the step-by-step guide on the **How to Assemble** page to ensure everything fits together perfectly.
 
-[How to Assemble Your Formicarium](#link-to-assembly-guide)
+[How to Assemble Your Formicarium](https://github.com/nicolas-rabault/AntCraft/wiki/Assemble-your-nest)
 
 ---
 
