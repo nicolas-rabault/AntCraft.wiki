@@ -10,7 +10,7 @@ If you're looking for a quick and simple way to start, you can download **ready-
 ### 2. **Create a Custom Nest (Advanced Option)**
 For those who want a more personalized touch or want to create and share their own design, you can generate a **custom nest frame** and design your own galleries and parts by yourself. This method gives you full creative control over your formicarium's layout.
 
-[Generate a Custom Nest](#link-to-custom-nest-guide)
+[Generate a Custom Nest](https://github.com/nicolas-rabault/AntCraft/wiki/Generate-Your-Custom-Nest)
 
 ---
 
