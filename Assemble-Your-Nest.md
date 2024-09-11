@@ -15,6 +15,12 @@ Once all your parts are printed, it’s time to assemble your nest. Follow these
 3. **Assemble the Humidifier**  
    Place the metal mesh in the hole, and sandwich it with the PVA moss. This will secure the moss and the mesh in place, ensuring proper humidity control and no ant escape.
 
+4. **Make some bottles**
+    Put some piece of whool in the bottle cap they will bring water to the PVA moss trough capilarity. To test it put water in it then put it in the humidifier hole and you should see some bubbles.<br/>
+![image](https://github.com/user-attachments/assets/0cfaabf2-146d-4055-958d-fc5454d3463b)
+![image](https://github.com/user-attachments/assets/5aa853d7-2b5d-4cc8-92da-3f62fd99c630)
+
+
 ## Galleries Assembly
 
 1. **Fit the `ant_box` into the Frame**  
