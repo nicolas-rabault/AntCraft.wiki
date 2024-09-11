@@ -1,6 +1,6 @@
 - [Antcraft](https://github.com/nicolas-rabault/AntCraft/wiki)
 - [How To](https://github.com/nicolas-rabault/AntCraft/wiki/How-to)
-    - [Antcraft Library](https://github.com/nicolas-rabault/AntCraft/wiki/AntCraft-library)
     - [Generate Your Custom Nest](https://github.com/nicolas-rabault/AntCraft/wiki/Generate-Your-Custom-Nest)
     - [Print Your AntCraft Formicarium](https://github.com/nicolas-rabault/AntCraft/wiki/Print-you-AntCraft-Formicarium)
     - [Assemble Your Nest](https://github.com/nicolas-rabault/AntCraft/wiki/Assemble-your-nest)
+- [Antcraft Library](https://github.com/nicolas-rabault/AntCraft/wiki/AntCraft-library)
