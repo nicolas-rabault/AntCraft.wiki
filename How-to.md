@@ -26,7 +26,7 @@ AntCraft offers a variety of **options and parts** to make your formicarium uniq
 
 Besides the 3D printed components, you'll need some extra materials to complete your formicarium, such as tubing, water containers, and ventilation mesh. Be sure to visit the **Additional Parts** page to get everything you need.
 
-[See Additional Parts](#link-to-additional-parts)
+[See Additional Parts](https://github.com/nicolas-rabault/AntCraft/wiki/Additionnal-Parts)
 
 ---
 
