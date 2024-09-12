@@ -38,12 +38,4 @@ Once you've gathered all your parts, it's time to assemble your formicarium. Fol
 
 ---
 
-## Maintaining Your Formicarium
-
-To keep your ants healthy and your formicarium functioning properly, regular maintenance is key. Learn how to care for your formicarium on the **How to Maintain** page.
-
-[How to Maintain Your Formicarium](#link-to-maintenance-guide)
-
----
-
 You're now ready to start building your AntCraft formicarium! Whether you're using our pre-made models or designing your own, this project is designed to be accessible and fun. Happy crafting!
