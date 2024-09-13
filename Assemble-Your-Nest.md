@@ -39,4 +39,24 @@ Once all your parts are printed, it’s time to assemble your nest. Follow these
 
 # Hunting Area Assembly
 
-(Instructions coming soon.)
+1. **Attach Pillars to the Top Frame**  
+   Place the top part of the `frame` upside down. Carefully clip the pillars of the ant box into the designated slots. This will reinforce the pillars and prevent damage during the next steps.
+![image](https://github.com/user-attachments/assets/6745ee5d-c89c-4af9-b938-c15a35b7c621)
+![image](https://github.com/user-attachments/assets/4a827856-f226-44db-a7ce-49856eb8505c)
+
+2. **Insert the Ant Box into the Body Frame**  
+   Gently align the ant box (with the top `frame` still attached) with the body `frame`. Slowly and carefully press it down until it fits snugly at the bottom. Be cautious,applying too much pressure too can cause the pillars to break.
+![image](https://github.com/user-attachments/assets/e03e9cb3-d93d-46d8-868d-dbd175c04629)
+
+3. **Remove the Top Frame and Insert Acrylic Glass**  
+   Once the ant box is in place, remove the top `frame`. Now, insert your acrylic glass panels on the sides, ensuring a proper fit.
+![image](https://github.com/user-attachments/assets/a10ac288-2891-411c-8b54-afcb8e21d9fd)
+![image](https://github.com/user-attachments/assets/1f9a890e-1938-434d-99a1-5c8e54b88e44)
+![image](https://github.com/user-attachments/assets/399fab82-f2c7-4a04-b3d5-46e0c65ad406)
+
+4. **Reattach and Secure the Top Frame**  
+   Place the top `frame` back onto the body and secure it by screwing it into place. Ensure that everything is tight and well-aligned.
+![image](https://github.com/user-attachments/assets/8e2ba1a3-9456-4515-a616-402d0fb4d8ca)
+
+Now your modules are ready you can use some `door_join` to link them together.
+
