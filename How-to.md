@@ -18,7 +18,7 @@ For those who want a more personalized touch or want to create and share their o
 
 AntCraft offers a variety of **options and parts** to make your formicarium unique. Whether you want different chamber sizes, ventilation options, integrated thermometers, or extra accessories, you can explore all the possibilities on the **Options and Parts** page.
 
-[Explore Options and Parts](https://github.com/nicolas-rabault/AntCraft/wiki/Options-And-Partsts)
+[Explore Options and Parts](https://github.com/nicolas-rabault/AntCraft/wiki/Options-And-Parts)
 
 ---
 
