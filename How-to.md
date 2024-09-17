@@ -3,7 +3,7 @@
 There are two ways to create your custom AntCraft formicarium STL files:
 
 ### 1. **Download Pre-Made Models (Easiest Option)**
-If you're looking for a quick and simple way to start, you can download **ready-made STL files** from our community existing model library. These models are optimized for easy printing and assembly and are all compatible together.
+If you're looking for a quick and simple way to start, you can download **ready-made STL files** from our community existing model library. These models are optimized for easy printing and assembling and are all compatible together.
 
 [Download STL Files](https://github.com/nicolas-rabault/AntCraft/wiki/Model-library)
 
