@@ -11,7 +11,7 @@
 
 - **Parametric**: Customize every detail—from the size to the gallery design—to suit your colony's needs.
 - **Modular**: Expand and modify your setup as your ant colony grows. Parts can be easily rearranged or swapped.
-- **Community-Driven**: Being open-source, you can contribute your designs, use others' ideas, and help enhance the AntCraft formicarium.
+- **Community-Driven**: Being open-source, you can contribute with your designs, use others' ideas, and help enhance the AntCraft formicarium.
 - **Durable & Stylish**: Strong enough to withstand ant activity, with a beautiful design that complements your home decor. Customize exterior colors and design interiors for easy ant observation.
 - **Low Maintenance**: Easy to clean, refill, and maintain with built-in water indicators and optional feeding accessories.
 
