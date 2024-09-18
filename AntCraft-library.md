@@ -1,4 +1,4 @@
-Here, you'll find a collection of ready-to-print STL files for various AntCraft formicarium designs. These models are perfect if you're looking for a quick and easy way to build a functional, customizable home for your ant colony. Simply download, print, and assemble your chosen design. any of those design are compatibles, feel free to combine them as you want.
+Here, you'll find a collection of ready-to-print STL files for various AntCraft formicarium designs. These models are perfect if you're looking for a quick and easy way to build a functional, customizable home for your ant colony. Simply download, print, and assemble your chosen design. Any of those designs are compatible, feel free to combine them as you want.
 
 | Name               | Link                                               | Description                                                                  | Image                                                    |
 |--------------------|----------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------|
