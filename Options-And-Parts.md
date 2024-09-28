@@ -14,6 +14,7 @@ This table outlines the different options available for customizing your AntCraf
 | **Logo**             | Checkbox    | Adds the AntCraft logos to your nest.                                                       |
 | **Test Tube OD**     | Diameter    | Specifies the outside diameter of your test tube (ensure compatibility to avoid breakage).  |
 | **Pipe OD**          | Diameter    | Specifies the outside diameter of your pipe links (ensure compatibility to avoid breakage). |
+| **Bottle OD**        | Diameter    | Specifies the outside diameter (outside of the thread) of the head of your humidifier bottle. |
 
 ---
 
@@ -29,6 +30,7 @@ The main components that make up your AntCraft formicarium are listed below:
 | **cap**     | The part that holds the doors and the top glass in place.                                                     | ![Screenshot 2024-09-12 at 01 09 13](https://github.com/user-attachments/assets/79e01525-0f1b-4817-8ac1-b2c0310092f7)   |
 | **ant_box** | The inner part where the ants live and galleries are designed.                                                | ![Screenshot 2024-09-12 at 01 10 49](https://github.com/user-attachments/assets/aafc9aa8-a386-405e-b1f5-a75c32195b70)   |
 | **handle**  | The cover for the nest or the handle for the hunting area cover.                                              | ![Screenshot 2024-09-12 at 01 11 54](https://github.com/user-attachments/assets/534da7cc-15c2-4c8c-bade-66e9d53f1b4b)   |
+| **bottle_holder**  | The support of nest water bottle. You will have ot put some whool on it.                                   |  ![Screenshot 2024-09-28 at 15 07 39](https://github.com/user-attachments/assets/5a0133f7-23d3-444e-a13d-d086878a8439)  |
 
 ## Door Parts
 
