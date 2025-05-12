@@ -12,7 +12,7 @@ To start building your custom formicarium, you’ll need an Onshape account. If 
 2. **Open the 'Part Studio 1' Tab and Use `Derived`** ![Screenshot 2024-09-10 at 15 01 31](https://github.com/user-attachments/assets/ef427017-64bf-4eeb-a94a-76ed65569559)<br/>
    Inside your new document, navigate to **Part Studio 1**. Click on the `Derived` button to bring in parts from other documents.
 
-3. **Select 'Other Documents' tab and Search for 'AntCraft'**  
+3. **Select 'Other Documents' tab and Search for 'AntCraft' (current version is V0.1.2)**  
    In the `Derived` menu, choose **Other Documents**. Use the search bar to find the official **AntCraft** project. Make sure you select the main project, not any duplicates.<br/>![Screenshot 2024-09-10 at 14 34 15](https://github.com/user-attachments/assets/1c4be397-b9df-4ffb-8a00-1403cd74b906)
 
 4. **Choose the `Frame` and Set Your Options**  
